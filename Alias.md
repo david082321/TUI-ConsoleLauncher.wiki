@@ -92,7 +92,7 @@
 
 ## 格式化別名內容
 
-請前往這裡查看 *alias_content_format* ([behavior.xml](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))。
+請前往這裡查看 *alias_content_format* ([behavior.xml](https://github.com/david082321/TUI-ConsoleLauncher/wiki/Customize-T_UI#behaviorxml))。
 
 值：
 - `%a` -> 別名
