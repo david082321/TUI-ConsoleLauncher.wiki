@@ -6,7 +6,7 @@
 
 `apps -hide [appName]`
 
-## 顯示
+## 顯示
 
 `apps -show [appName]`
 
