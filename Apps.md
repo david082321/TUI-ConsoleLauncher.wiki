@@ -1,103 +1,103 @@
-## List
+## 列表
 
 `apps -ls`
 
-## Hide
+## 隱藏
 
 `apps -hide [appName]`
 
-## Show
+## 顯示
 
 `apps -show [appName]`
 
-## Show details (activites, services, ...)
+## 顯示詳細資料 (activites, services, ...)
 
 `apps -l [appName]`
 
-## Open the Play Store page
+## 打開Play商店頁面
 
 `apps -ps [appName]`
 
-## Open the Settings page
+## 打開「設定」頁面
 
 `apps -st [appName]`
 
-## Force-launch
+## 強制啟動
 
 `apps -frc [appName]`
 
-(You can launch both visible and hidden apps with this option)
+(您可以使用此選項啟動可見和隱藏的程式)
 
-## Open apps.xml
+## 打開 apps.xml
 
 `apps -file`
 
-## Set default-apps
+## 設定預設程式
 
 `apps -default_app [index] [appName]`
 
-**index**: the index of the chosen default app (1 <= index <= 5)  
-**appName**: the name of the chosen app, or "most_used", or "null"
+**index**: 所選預設應用程式的索引 (1 <= index <= 5)  
+**appName**: 所選應用的名稱，或「most_used」(常用)，或「null」(空)
 
-## Reset launched_times
+## 重設啟動次數
 
 `apps -reset [appName]`
 
-# App Groups
+# 程式群組
 
-App groups have been introduced in t-ui 6.3b (beta). They allow you to create sets of apps which belong to the same categories (games, settings, etc...). 
+程式群組已在 t-ui 6.3b（beta）中引入。它們允許您建立屬於相同類別（遊戲，設定等）的應用程式集。
 
-Moreover, you can set a custom background and foreground color, in order to make your suggestions more explicative and clear.
+此外，您可以設定自訂背景和前景色，以使您的建議更具說明性和清晰度。
 
-## Create a group
+## 建立群組
 
 `apps -mkgp [groupName]`
 
-This created an empty group with the given name (spaces are not allowed).
+This created an empty group with the given name (不允許使用空格).
 
-## Delete a group
+## 刪除群組
 
 `apps -rmgp [groupName]`
 
-## Add an app
+## 程式加入群組
 
 `apps -addtogp [groupName] [appName]`
 
-## Remove an app
+## 程式移出群組
 
 `apps -rmfromgp [groupName] [appName]`
 
-## Sorting
+## 排序
 
-Since t-ui beta 6.5 you can **sort** your app groups changing the entry: `app_groups_sorting`.
+從 t-ui beta 6.5 開始，您可以對您的應用程式組進行 **排序**： `app_groups_sorting`。
 
-### Values:
-- **0** = time up->down
-- **1** = time down->up
-- **2** = alphabetical up->down
-- **3** = alphabetical down->up
-- **4** = most used up->down
-- **5** = most used down->up
+### 值:
+- **0** = 時間 上->下
+- **1** = 時間 下->上
+- **2** = 字母 上->下
+- **3** = 字母 下->上
+- **4** = 常用 上->下
+- **5** = 常用 下->上
 
-Example:<br>
+例如：<br>
 `$ config -set app_groups_sorting 3`
 
-## Set the background color
+## 設定背景顏色
 
 `apps -gp_bg_color [groupName] [#color]`
 
 (check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details)
  about colors
-## Set the foreground color
+## 設定前景顏色
 
 `apps -gp_fore_color [groupName] [#color]`
 
 (check [here](https://github.com/Andre1299/TUI-ConsoleLauncher/wiki/Defining-Colors) for more details about colors)
 
-## List your groups
+## 列出所有群組
 
 `apps -lsgp`
 
-## List the apps inside a group
+## 列出群組內程式
 
 `apps -lsgp [groupName]`
