@@ -59,12 +59,15 @@
 
 要建立參數化別名，請使用常用指令
 `alias -add`
+
 但你想要放置一個參數的地方 **插入** 你的 **標記**。
 
 例如，如果你的 *alias_param_marker* 是「%」（預設）
+
 `alias -add myAlias echo 嗨%，這是%！`
 
 要使用此別名，您需要輸入別名的 **名稱**，以及 *alias_param_separator*（預設情況下為「,」） **分隔您的參數**。
+
 `myAlias 使用者,測試參數`
 
 輸出：
