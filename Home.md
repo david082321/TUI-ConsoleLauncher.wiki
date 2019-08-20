@@ -1,5 +1,8 @@
 PS. 翻譯 by david082321
+
 原文地址：[https://github.com/fAndreuzzi/TUI-ConsoleLauncher/wiki](https://github.com/fAndreuzzi/TUI-ConsoleLauncher/wiki)
+
+
 
 
 這是關於 **T-UI** 的  **維基**/**教學**  (Linux CLI Launcher)。 
